@@ -5,6 +5,13 @@
   "minVersionCode": 0,
   "messages": [
   {
+    "id": "celebration",
+    "date": "2027-01-01",
+     "until": "2027-01-06",
+    "title": "Happy New Year!",
+    "text": "Wishing you a fantastic start to the new year! May it be filled with joy, success, and memorable moments."
+  },
+  {
     "id": "news-page",
     "date": "2026-12-25",
     "title": "Say hello to News",
