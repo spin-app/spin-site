@@ -3,5 +3,14 @@
   "discogsMessage": null,
   "notice": null,
   "minVersionCode": 0,
-  "messages": []
+  "messages": [
+  {
+    "id": "news-page",
+    "date": "2026-12-25",
+    "title": "Say hello to News",
+    "text": "New features and announcements now live here, behind the bell on Home."
+  }
+]
 }
+
+
