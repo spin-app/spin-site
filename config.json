@@ -8,7 +8,7 @@
     "id": "celebration",
     "date": "2027-01-01",
      "until": "2027-01-06",
-    "title": "Happy New Year!",
+    "title": "Happy New Year! (from config.json)",
     "text": "Wishing you a fantastic start to the new year! May it be filled with joy, success, and memorable moments."
   },
   {
